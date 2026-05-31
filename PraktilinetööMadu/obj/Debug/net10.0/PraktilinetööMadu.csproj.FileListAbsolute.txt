@@ -1,0 +1,15 @@
+C:\Users\HP\source\repos\Praktilinet-Madu\PraktilinetööMadu\bin\Debug\net10.0\PraktilinetööMadu.exe
+C:\Users\HP\source\repos\Praktilinet-Madu\PraktilinetööMadu\bin\Debug\net10.0\PraktilinetööMadu.deps.json
+C:\Users\HP\source\repos\Praktilinet-Madu\PraktilinetööMadu\bin\Debug\net10.0\PraktilinetööMadu.runtimeconfig.json
+C:\Users\HP\source\repos\Praktilinet-Madu\PraktilinetööMadu\bin\Debug\net10.0\PraktilinetööMadu.dll
+C:\Users\HP\source\repos\Praktilinet-Madu\PraktilinetööMadu\bin\Debug\net10.0\PraktilinetööMadu.pdb
+C:\Users\HP\source\repos\Praktilinet-Madu\PraktilinetööMadu\obj\Debug\net10.0\PraktilinetööMadu.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\source\repos\Praktilinet-Madu\PraktilinetööMadu\obj\Debug\net10.0\PraktilinetööMadu.AssemblyInfoInputs.cache
+C:\Users\HP\source\repos\Praktilinet-Madu\PraktilinetööMadu\obj\Debug\net10.0\PraktilinetööMadu.AssemblyInfo.cs
+C:\Users\HP\source\repos\Praktilinet-Madu\PraktilinetööMadu\obj\Debug\net10.0\PraktilinetööMadu.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\Praktilinet-Madu\PraktilinetööMadu\obj\Debug\net10.0\PraktilinetööMadu.sourcelink.json
+C:\Users\HP\source\repos\Praktilinet-Madu\PraktilinetööMadu\obj\Debug\net10.0\PraktilinetööMadu.dll
+C:\Users\HP\source\repos\Praktilinet-Madu\PraktilinetööMadu\obj\Debug\net10.0\refint\PraktilinetööMadu.dll
+C:\Users\HP\source\repos\Praktilinet-Madu\PraktilinetööMadu\obj\Debug\net10.0\PraktilinetööMadu.pdb
+C:\Users\HP\source\repos\Praktilinet-Madu\PraktilinetööMadu\obj\Debug\net10.0\PraktilinetööMadu.genruntimeconfig.cache
+C:\Users\HP\source\repos\Praktilinet-Madu\PraktilinetööMadu\obj\Debug\net10.0\ref\PraktilinetööMadu.dll
